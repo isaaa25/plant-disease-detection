@@ -1,0 +1,12 @@
+pip freeze > requirements_full.txt
+# then edit and keep only needed packages, example:
+# tensorflow>=2.12
+# gradio>=3.0
+# numpy
+# pandas
+# scikit-learn
+# PILLOW
+# requests
+# matplotlib
+# seaborn
+mv requirements_full.txt requirements.txt
